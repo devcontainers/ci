@@ -453,7 +453,7 @@ jobs:
       - name: Validate runCmdOutput output
         run: |
           echo "'runCmdOutput' value: $runCmdOutput"
-          if [["$runCmdOutput" = *my-host*]]; then
+          if [[ "$runCmdOutput" != *my-host* ]]; then
             echo "'runCmdOutput' output of simpletest step doesn't contain expected value 'my-host'"
             exit 1
           fi
@@ -492,7 +492,7 @@ jobs:
       - name: Validate runCmdOutput output
         run: |
           echo "'runCmdOutput' value: $runCmdOutput"
-          if [["$runCmdOutput" = *my-host*]]; then
+          if [[ "$runCmdOutput" != *my-host* ]]; then
             echo "'runCmdOutput' output of configfiletest step doesn't contain expected value 'my-host'"
             exit 1
           fi
@@ -1009,7 +1009,7 @@ jobs:
       - name: Validate runCmdOutput output
         run: |
           echo "'runCmdOutput' value: $runCmdOutput"
-          if [["$runCmdOutput" = *my-host*]]; then
+          if [[ "$runCmdOutput" != *my-host* ]]; then
             echo "'runCmdOutput' output of platform-with-runcmd step doesn't contain expected value 'my-host'"
             exit 1
           fi
